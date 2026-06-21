@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GST Calculator India | Smart Tax Tool</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<header>
+
+<nav class="navbar">
+
+<h2 class="logo">
+GST Calculator
+</h2>
+
+<ul>
+
+<li><a href="#calculator">Calculator</a></li>
+
+<li><a href="#rates">GST Rates</a></li>
+
+<li><a href="#faq">FAQ</a></li>
+
+<li><a href="#about">About</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+GST Calculator India 2026
+</h1>
+
+<p>
+
+Calculate GST instantly with detailed tax breakdown,
+CGST & SGST calculations, GST-inclusive and GST-exclusive
+pricing. Perfect for students, shopkeepers,
+freelancers, accountants and business owners.
+
+</p>
+
+<a href="#calculator" class="hero-btn">
+Start Calculating
+</a>
+
+</div>
+
+</section>
+
+<!-- Calculator -->
+
+<section id="calculator" class="calculator-section">
+
+<h2>
+GST Calculator
+</h2>
+
+<p class="section-text">
+
+Enter amount and select GST rate to calculate
+tax instantly.
+
+</p>
+
+<div class="calculator-card">
+
+<div class="input-box">
+
+<label>
+Enter Amount
+</label>
+
+<input
+type="number"
+id="amount"
+placeholder="Enter amount ₹">
+
+</div>
+
+<div class="input-box">
+
+<label>
+Choose GST Rate
+</label>
+
+<select id="gst">
+
+<option value="5">5% GST</option>
+
+<option value="12">12% GST</option>
+
+<option value="18" selected>18% GST</option>
+
+<option value="28">28% GST</option>
+
+</select>
+
+</div>
+
+<div class="btn-group">
+
+<button onclick="calculateGST()" class="calculate">
+
+Calculate GST
+
+</button>
+
+<button onclick="resetData()" class="reset">
+
+Reset
+
+</button>
+
+</div>
+
+<div class="results">
+
+<h3>Calculation Summary</h3>
+
+<div class="box">
+
+<p>GST Amount</p>
+
+<h4>
+₹ <span id="gstAmount">0</span>
+</h4>
+
+</div>
+
+<div class="box">
+
+<p>CGST</p>
+
+<h4>
+₹ <span id="cgst">0</span>
+</h4>
+
+</div>
+
+<div class="box">
+
+<p>SGST</p>
+
+<h4>
+₹ <span id="sgst">0</span>
+</h4>
+
+</div>
+
+<div class="box">
+
+<p>Total Amount</p>
+
+<h4>
+₹ <span id="totalAmount">0</span>
+</h4>
+
+</div>
+
+</div>
+
+<a href="https://digitalheroesco.com" target="_blank">
+
+<button class="digital">
+
+Built for Digital Heroes
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- GST Rates -->
+
+<section id="rates" class="gst-rates">
+
+<h2>
+GST Rates in India
+</h2>
+
+<table>
+
+<tr>
+
+<th>GST Rate</th>
+
+<th>Category</th>
+
+<th>Examples</th>
+
+</tr>
+
+<tr>
+
+<td>5%</td>
+
+<td>Essential Goods</td>
+
+<td>Tea, Sugar, Edible Oil</td>
+
+</tr>
+
+<tr>
+
+<td>12%</td>
+
+<td>Processed Goods</td>
+
+<td>Butter, Packed Foods</td>
+
+</tr>
+
+<tr>
+
+<td>18%</td>
+
+<td>Standard Goods & Services</td>
+
+<td>Electronics, Restaurants</td>
+
+</tr>
+
+<tr>
+
+<td>28%</td>
+
+<td>Luxury Goods</td>
+
+<td>Luxury Cars, Premium Products</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- Benefits -->
+
+<section class="benefits">
+
+<h2>
+Benefits of GST
+</h2>
+
+<div class="benefit-container">
+
+<div class="benefit-card">
+
+<h3>
+One Nation One Tax
+</h3>
+
+<p>
+
+GST replaced multiple indirect taxes with a unified system.
+
+</p>
+
+</div>
+
+<div class="benefit-card">
+
+<h3>
+Transparency
+</h3>
+
+<p>
+
+Provides clear taxation and reduces confusion.
+
+</p>
+
+</div>
+
+<div class="benefit-card">
+
+<h3>
+Business Growth
+</h3>
+
+<p>
+
+Simplifies compliance and improves efficiency.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Features -->
+
+<section class="features">
+
+<h2>
+Why Use This Tool?
+</h2>
+
+<div class="feature-container">
+
+<div class="feature">
+
+<h3>⚡ Fast</h3>
+
+<p>
+Instant GST calculations
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>📊 Accurate</h3>
+
+<p>
+Reliable tax calculations
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>💻 Responsive</h3>
+
+<p>
+Works on all devices
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>🔒 Free</h3>
+
+<p>
+No signup required
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FAQ -->
+
+<section id="faq" class="faq">
+
+<h2>
+Frequently Asked Questions
+</h2>
+
+<div class="faq-box">
+
+<h3>
+What is GST?
+</h3>
+
+<p>
+
+GST stands for Goods and Services Tax applied
+on goods and services in India.
+
+</p>
+
+</div>
+
+<div class="faq-box">
+
+<h3>
+How is GST calculated?
+</h3>
+
+<p>
+
+GST = Amount × GST Rate ÷ 100
+
+</p>
+
+</div>
+
+<div class="faq-box">
+
+<h3>
+What is CGST and SGST?
+</h3>
+
+<p>
+
+GST is divided equally into CGST and SGST
+for intra-state transactions.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about" class="about">
+
+<h2>
+About Project
+</h2>
+
+<p>
+
+This Smart GST Calculator is a modern web application
+built using HTML, CSS and JavaScript. It helps users
+calculate GST, CGST, SGST and final payable amounts
+instantly.
+
+</p>
+
+<p>
+
+Created By: Ananya Kumari
+
+</p>
+
+<p>
+
+Email: ananya@gmail.com
+
+</p>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+
+© 2026 GST Calculator | Digital Heroes Trial Task
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

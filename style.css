@@ -1,0 +1,365 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#667eea,#764ba2);
+color:#333;
+overflow-x:hidden;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(15px);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:700;
+}
+
+.navbar ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+.navbar a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+.navbar a:hover{
+color:#ffe082;
+}
+
+/* Hero */
+
+.hero{
+min-height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:50px 20px;
+}
+
+.hero-content{
+max-width:850px;
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+line-height:1.8;
+margin-bottom:25px;
+}
+
+.hero-btn{
+display:inline-block;
+padding:14px 30px;
+background:white;
+color:#667eea;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.hero-btn:hover{
+transform:translateY(-5px);
+}
+
+/* Sections */
+
+section{
+padding:80px 8%;
+}
+
+.section-text{
+text-align:center;
+margin-bottom:25px;
+}
+
+/* Calculator */
+
+.calculator-section{
+background:white;
+}
+
+.calculator-section h2{
+text-align:center;
+font-size:36px;
+margin-bottom:15px;
+}
+
+.calculator-card{
+max-width:650px;
+margin:auto;
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.input-box{
+margin-bottom:20px;
+}
+
+.input-box label{
+display:block;
+margin-bottom:8px;
+font-weight:600;
+}
+
+input,
+select{
+width:100%;
+padding:15px;
+border:2px solid #ddd;
+border-radius:12px;
+font-size:16px;
+outline:none;
+}
+
+input:focus,
+select:focus{
+border-color:#667eea;
+}
+
+.btn-group{
+display:flex;
+gap:15px;
+margin-top:15px;
+}
+
+button{
+border:none;
+cursor:pointer;
+padding:15px;
+font-size:16px;
+font-weight:600;
+border-radius:12px;
+transition:.3s;
+}
+
+.calculate{
+background:#667eea;
+color:white;
+flex:1;
+}
+
+.reset{
+background:#222;
+color:white;
+flex:1;
+}
+
+button:hover{
+transform:translateY(-4px);
+}
+
+.results{
+margin-top:30px;
+}
+
+.results h3{
+margin-bottom:15px;
+text-align:center;
+}
+
+.box{
+background:#f4f4f4;
+padding:15px;
+margin-bottom:12px;
+border-radius:12px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.box h4{
+color:#667eea;
+}
+
+.digital{
+width:100%;
+background:#111;
+color:white;
+margin-top:15px;
+}
+
+/* Table */
+
+.gst-rates{
+background:#f8f9ff;
+}
+
+.gst-rates h2{
+text-align:center;
+margin-bottom:25px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+th{
+background:#667eea;
+color:white;
+}
+
+th,
+td{
+padding:15px;
+border:1px solid #eee;
+text-align:center;
+}
+
+/* Benefits */
+
+.benefits{
+background:white;
+text-align:center;
+}
+
+.benefit-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.benefit-card{
+background:#f4f6ff;
+width:300px;
+padding:25px;
+border-radius:20px;
+transition:.3s;
+}
+
+.benefit-card:hover{
+transform:translateY(-10px);
+}
+
+/* Features */
+
+.features{
+text-align:center;
+background:#f8f9ff;
+}
+
+.feature-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.feature{
+background:white;
+width:250px;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+/* FAQ */
+
+.faq{
+background:white;
+}
+
+.faq h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.faq-box{
+background:#f5f5f5;
+padding:20px;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+.faq-box h3{
+margin-bottom:10px;
+}
+
+/* About */
+
+.about{
+text-align:center;
+background:#f8f9ff;
+}
+
+.about p{
+max-width:800px;
+margin:15px auto;
+line-height:1.8;
+}
+
+/* Footer */
+
+footer{
+background:#111827;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+.navbar{
+flex-direction:column;
+gap:15px;
+}
+
+.navbar ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.btn-group{
+flex-direction:column;
+}
+
+.calculator-card{
+padding:25px;
+}
+
+}
